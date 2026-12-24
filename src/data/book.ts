@@ -16,7 +16,7 @@ export const BOOK_DATA = {
   coverImage: img("img_055"),
   backCoverComposite: img("img_296"),
   whyReadGraphic: img("img_044"),
-  qrImage: img("img_178"),
+  qrImage: "/images/bribooks-qr.png",
   upcomingBookNote:
     "Alongside Beyond Disability, Viraj writes original stories and poems pouring emotion and imagination into every line — his next poetry collection is currently on the way.",
   whyToRead: [
