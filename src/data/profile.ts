@@ -32,7 +32,7 @@ export const PROFILE = {
   vloggerHandle: "Viraj The Vlogger !",
   youtubeUrl: "https://www.youtube.com/@virajthevlogger",
   avatarImage: "/images/viraj-avatar.webp",
-  heroPortrait: img("img_219"),
+  heroPortrait: "/images/viraj-hero.webp",
   blazerCutout: img("img_109"),
   speakerCutout: img("img_120"),
   bio: "A specially-abled (permanently multiple disabled) 13-year-old young author, poet, and national-award-winning child scientist from Washim, Maharashtra, Viraj Sandip Shinde is also a celebrated motivator, public speaker, and youth representative for Childline Counseling 1098 across Maharashtra through his award-winning book Beyond Disability.",
