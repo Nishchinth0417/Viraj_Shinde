@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  --bg-ivory: #fdfbf7;
+  --bg-warm: #f6f0e4;
+  --ink-navy: #0f2744;
+  --ink-deep: #09182b;
+  --accent-gold: #d97706;
+  --accent-amber: #f59e0b;
+  --accent-bronze: #6b4423;
+  --border-stone: #e6ddd0;
+}
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-devanagari: "Noto Sans Devanagari", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-ivory);
+  color: var(--ink-navy);
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--ink-navy);
+  font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.font-devanagari {
+  font-family: "Noto Sans Devanagari", "Plus Jakarta Sans", sans-serif;
+}
+
+/* Subtle editorial dot texture */
+.bg-editorial-grid {
+  background-image: radial-gradient(rgba(15, 39, 68, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Accessible focus styles */
+:focus-visible {
+  outline: 2px solid #d97706;
+  outline-offset: 2px;
+}
+
+button,
+a,
+[role="tab"] {
+  touch-action: manipulation;
+}
+
+/* Hide scrollbars for horizontal mobile filter strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
