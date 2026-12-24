@@ -62,6 +62,17 @@ export default function HomePage() {
                 <span>INSPIRE-MANAK 12th Edition National Winner (DST, Govt. of India)</span>
               </div>
 
+              {/* Mobile-only Hero Speaker Image (between badge and heading) */}
+              <div className="lg:hidden">
+                <div className="mx-auto max-w-[260px] overflow-hidden rounded-3xl border-2 border-amber-300/70 bg-gradient-to-b from-[#0F2744] to-[#09182B] px-4 pt-4 shadow-xl">
+                  <img
+                    src={PROFILE.speakerCutout}
+                    alt="Viraj Shinde speaking with a microphone"
+                    className="mx-auto max-h-64 w-auto object-contain object-bottom drop-shadow-2xl"
+                  />
+                </div>
+              </div>
+
               <div className="space-y-3">
                 <h1 className="font-display text-4xl font-extrabold tracking-tight text-[#0F2744] sm:text-5xl lg:text-6xl">
                   {PROFILE.name}
